@@ -11,3 +11,11 @@
 6. `reboot`
 
 ## Set Up Networking
+1. Install avahi using `sudo apt install avahi-daemon`
+2. Edit your hosts file using 'sudo nano /etc/hosts'
+3. Add a new line at the bottom reading `127.0.0.1 pixyserver`
+4. Save and close the file by pressing `Ctrl^X` then `Y` then `Enter`
+5. Edit your hostname file using `sudo nano /etc/hostname'
+6. Delete the first line and type `pixyserver`
+7. Save and close the file by pressing `Ctrl^X` then `Y` then `Enter`
+8. `reboot`
