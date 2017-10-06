@@ -19,3 +19,6 @@
 6. Delete the first line and type `pixyserver`
 7. Save and close the file by pressing `Ctrl^X` then `Y` then `Enter`
 8. `reboot`
+
+##Set up LibPixyUSB
+[Setting up LibPixyUSB](https://github.com/team-2449/pixy-tools/wiki/Installing-LibPixyUSB)
